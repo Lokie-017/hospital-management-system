@@ -1,0 +1,5 @@
+Alembic migration environment for the Hospital Management System.
+
+Run migrations from the backend directory:
+
+    alembic upgrade head
